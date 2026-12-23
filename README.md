@@ -66,3 +66,37 @@ https://github.com/sagardasbaniya97/Adaptive-Resource-Allocation-in-Multiprogram
 ---
 
 ## 📂 Project Structure
+Skip to content
+sagardasbaniya97
+Adaptive-Resource-Allocation-in-Multiprogramming-Systems
+Repository navigation
+Code
+Issues
+Pull requests
+Agents
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+Comparing changes
+Choose two branches to see what’s changed or to start a new pull request. If you need to, you can also  or learn more about diff comparisons.
+...
+There isn’t anything to compare.
+main is up to date with all commits from add-my-contribution. Try switching the base for your comparison.
+
+ Showing  with 0 additions and 0 deletions.
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+
