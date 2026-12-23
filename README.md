@@ -50,7 +50,7 @@ This project addresses the need for a **dynamic and adaptive resource allocation
 ---
 
 ## 🖥️ Screenshots
-Screenshots of the dashboard, graphs, and process tables are included in the project report.
+Screenshots of the dashboard, graphs, and process tables are included in the project reports.
 
 ---
 
